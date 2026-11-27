@@ -1,4 +1,4 @@
-# Método de Gauss y Gauss-Jordan
+# Actividad 32
  
 ## Resuelve las ecuaciones por Gauss 
  
