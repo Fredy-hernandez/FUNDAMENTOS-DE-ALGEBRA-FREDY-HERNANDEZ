@@ -1,6 +1,6 @@
 # Método de Gauss y Gauss-Jordan
  
-## Resuelve las ecuaciones por Gauss (ejercicios 37 al 44)
+## Resuelve las ecuaciones por Gauss 
  
 ### Ejercicio 37:
  
@@ -122,7 +122,7 @@ Solución: $a = -2,\quad b = 4,\quad c = -2$
 - Renglón 1: $5a + 5 - 5 = -30 \to a = -6$
 Solución: $a = -6,\quad b = -1,\quad c = 5$
  
-## Resuelve las ecuaciones por Gauss-Jordan (ejercicios 45 al 52)
+## Resuelve las ecuaciones por Gauss-Jordan 
  
 ### Ejercicio 45:
  
