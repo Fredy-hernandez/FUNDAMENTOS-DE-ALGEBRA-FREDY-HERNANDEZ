@@ -1,272 +1,269 @@
-# Actividad 29
-
-
-### Encuentra el determinante de las siguientes matrices:
-
-**13)**
-
-```math
-\det \begin{bmatrix} 3 & -4 & -1 \\ -1 & 2 & 2 \\ -3 & -1 & 2 \end{bmatrix} =
-\big((3)(2)(2) + (-1)(-1)(-1) + (-3)(-4)(2)\big) - \big((-3)(2)(-1) + (3)(-1)(2) + (-1)(-4)(2)\big) =
-(12 - 1 + 24) - (6 - 6 + 8) =
-35 - 8 = 27
-```
-
-**14)**
-
-```math
-\det \begin{bmatrix} 3 & 0 & 2 \\ 4 & 5 & -2 \\ -1 & -3 & -4 \end{bmatrix} =
-\big((3)(5)(-4) + (4)(-3)(2) + (-1)(0)(-2)\big) - \big((-1)(5)(2) + (3)(-3)(-2) + (4)(0)(-4)\big) =
-(-60 - 24 + 0) - (-10 + 18 + 0) =
--84 - 8 = -92
-```
-
-**15)**
-
-```math
-\det \begin{bmatrix} -1 & 4 & -4 \\ 0 & -3 & 4 \\ 0 & 0 & 0 \end{bmatrix} = 0
-```
-
-**16)**
-
-```math
-\det \begin{bmatrix} 6 & -5 & 1 \\ -4 & 6 & -3 \\ 2 & 6 & -2 \end{bmatrix} =
-\big((6)(6)(-2) + (-4)(6)(1) + (2)(-5)(-3)\big) - \big((2)(6)(1) + (6)(6)(-3) + (-4)(-5)(-2)\big) =
-(-72 - 24 + 30) - (12 - 108 - 40) =
--66 - (-136) = 70
-```
-
-**17)**
-
-```math
-\det \begin{bmatrix} 1 & -5 & -5 \\ 7 & -3 & -1 \\ -2 & -6 & 0 \end{bmatrix} =
-\big((1)(-3)(0) + (7)(-6)(-5) + (-2)(-5)(-1)\big) - \big((-2)(-3)(-5) + (1)(-6)(-1) + (7)(-5)(0)\big) =
-(0 + 210 - 10) - (-30 + 6 + 0) =
-200 - (-24) = 224
-```
-
-**18)**
-
-```math
-\det \begin{bmatrix} -5 & 1 & -4 \\ -3 & -6 & -4 \\ -1 & -1 & -4 \end{bmatrix} =
-\big((-5)(-6)(-4) + (-3)(-1)(-4) + (-1)(1)(-4)\big) - \big((-1)(-6)(-4) + (-5)(-1)(-4) + (-3)(1)(-4)\big) =
-(-120 - 12 + 4) - (-24 - 20 + 12) =
--128 - (-32) = -96
-```
-
-**19)**
-
-```math
-\det \begin{bmatrix} -1 & -1 & -3 \\ -6 & -6 & -3 \\ 3 & 6 & -2 \end{bmatrix} =
-\big((-1)(-6)(-2) + (-6)(6)(-3) + (3)(-1)(-3)\big) - \big((3)(-6)(-3) + (-1)(6)(-3) + (-6)(-1)(-2)\big) =
-(-12 + 108 + 9) - (54 + 18 - 12) =
-105 - 60 = 45
-```
-
-**20)**
-
-```math
-\det \begin{bmatrix} -2 & 2 & -2 \\ 5 & -2 & 1 \\ -1 & 5 & 3 \end{bmatrix} =
-\big((-2)(-2)(3) + (5)(5)(-2) + (-1)(2)(1)\big) - \big((-1)(-2)(-2) + (-2)(5)(1) + (5)(2)(3)\big) =
-(12 - 50 - 2) - (-4 - 10 + 30) =
--40 - 16 = -56
-```
-
----
-
-### Calcula el determinante usando la regla de Sarrus:
-
-**21)**
-
-```math
-\begin{vmatrix} -6 & 0 & -3 \\ 3 & 4 & -8 \\ 10 & 7 & 11 \end{vmatrix} =
-\big((-6)(4)(11) + (3)(7)(-3) + (10)(0)(-8)\big) - \big((10)(4)(-3) + (-6)(7)(-8) + (3)(0)(11)\big) =
-(-264 - 63 + 0) - (-120 + 336 + 0) =
--327 - 216 = -543
-```
-
-**22)**
-
-```math
-\begin{vmatrix} 10 & -5 & 0 \\ 7 & -2 & -1 \\ 5 & -3 & 1 \end{vmatrix} =
-\big((10)(-2)(1) + (7)(-3)(0) + (5)(-5)(-1)\big) - \big((5)(-2)(0) + (10)(-3)(-1) + (7)(-5)(1)\big) =
-(-20 + 0 + 25) - (0 + 30 - 35) =
-5 - (-5) = 10
-```
-
-**23)**
-
-```math
-\begin{vmatrix} -9 & 11 & 5 \\ 9 & 10 & 0 \\ -2 & 9 & 10 \end{vmatrix} =
-\big((-9)(10)(10) + (9)(9)(5) + (-2)(11)(0)\big) - \big((-2)(10)(5) + (-9)(9)(0) + (9)(11)(10)\big) =
-(-900 + 405 + 0) - (-100 + 0 + 990) =
--495 - 890 = -1385
-```
-
-**24)**
-
-```math
-\begin{vmatrix} 5 & -7 & 12 \\ -11 & -5 & 7 \\ 1 & 10 & 11 \end{vmatrix} =
-\big((5)(-5)(11) + (-11)(10)(12) + (1)(-7)(7)\big) - \big((1)(-5)(12) + (5)(10)(7) + (-11)(-7)(11)\big) =
-(-275 - 1320 - 49) - (-60 + 350 + 847) =
--1644 - 1137 = -2781
-```
-
-**25)**
-
-```math
-\begin{vmatrix} -8 & 5 & 11 \\ 2 & 1 & 10 \\ 2 & 12 & 4 \end{vmatrix} =
-\big((-8)(1)(4) + (2)(12)(11) + (2)(5)(10)\big) - \big((2)(1)(11) + (-8)(12)(10) + (2)(5)(4)\big) =
-(-32 + 264 + 100) - (22 - 960 + 40) =
-332 - (-898) = 1230
-```
-
-**26)**
-
-```math
-\begin{vmatrix} -7 & 8 & 2 \\ 1 & -3 & 2 \\ 0 & 4 & 1 \end{vmatrix} =
-\big((-7)(-3)(1) + (1)(4)(2) + (0)(8)(2)\big) - \big((0)(-3)(2) + (-7)(4)(2) + (1)(8)(1)\big) =
-(21 + 8 + 0) - (0 - 56 + 8) =
-29 - (-48) = 77
-```
-
-**27)**
-
-```math
-\begin{vmatrix} -6 & -4 & -11 \\ 3 & -9 & 6 \\ -12 & 1 & -11 \end{vmatrix} =
-\big((-6)(-9)(-11) + (3)(1)(-11) + (-12)(-4)(6)\big) - \big((-12)(-9)(-11) + (-6)(1)(6) + (3)(-4)(-11)\big) =
-(-594 - 33 + 288) - (-1188 - 36 + 132) =
--339 - (-1092) = 753
-```
-
-**28)**
-
-```math
-\begin{vmatrix} 0 & 12 & 3 \\ 6 & 6 & -4 \\ -7 & -3 & -8 \end{vmatrix} =
-\big((0)(6)(-8) + (6)(-3)(3) + (-7)(12)(-4)\big) - \big((-7)(6)(3) + (0)(-3)(-4) + (6)(12)(-8)\big) =
-(0 - 54 + 336) - (-126 + 0 - 576) =
-282 - (-702) = 984
-```
-
----
-
-### Calcula el determinante usando el método de cofactores:
-
-**29)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} -6 & 1 & 5 & 8 & -7 \\ 3 & 9 & 9 & -3 & -6 \\ 6 & 5 & 0 & -10 & -5 \\ 4 & 0 & -1 & -3 & -7 \\ 9 & 10 & 2 & -10 & -4 \end{bmatrix}
-&= 6 \begin{vmatrix} 1 & 5 & 8 & -7 \\ 9 & 9 & -3 & -6 \\ 0 & -1 & -3 & -7 \\ 10 & 2 & -10 & -4 \end{vmatrix}
-- 5 \begin{vmatrix} -6 & 5 & 8 & -7 \\ 3 & 9 & -3 & -6 \\ 4 & -1 & -3 & -7 \\ 9 & 2 & -10 & -4 \end{vmatrix}
-+ 10 \begin{vmatrix} -6 & 1 & 5 & -7 \\ 3 & 9 & 9 & -6 \\ 4 & 0 & -1 & -7 \\ 9 & 10 & 2 & -4 \end{vmatrix}
-- 5 \begin{vmatrix} -6 & 1 & 5 & 8 \\ 3 & 9 & 9 & -3 \\ 4 & 0 & -1 & -3 \\ 9 & 10 & 2 & -10 \end{vmatrix} \\
-&= 6(180 - 1080 - 2520) - 5(3384 - 225 - 3768 + 798) + 10(1440 - 171 + 1764) - 5(-1440 + 45 + 756) \\
-&= 6(-3420) - 5(189) + 10(3033) - 5(-639) \\
-&= -20520 - 945 + 30330 + 3195 = 12060
-\end{aligned}
-```
-
-**30)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} -8 & -9 & 9 & 0 & 0 \\ 4 & -9 & 4 & -1 & 7 \\ 4 & -7 & -3 & 7 & -1 \\ 2 & 9 & 5 & 7 & -4 \\ -9 & -10 & 5 & -3 & 4 \end{bmatrix}
-&= -8 \begin{vmatrix} -9 & 4 & -1 & 7 \\ -7 & -3 & 7 & -1 \\ 9 & 5 & 7 & -4 \\ -10 & 5 & -3 & 4 \end{vmatrix}
-+ 9 \begin{vmatrix} 4 & 4 & -1 & 7 \\ 4 & -3 & 7 & -1 \\ 2 & 5 & 7 & -4 \\ -9 & 5 & -3 & 4 \end{vmatrix}
-+ 9 \begin{vmatrix} 4 & -9 & -1 & 7 \\ 4 & -7 & 7 & -1 \\ 2 & 9 & 7 & -4 \\ -9 & -10 & -3 & 4 \end{vmatrix} \\
-&= -8(2502 + 508 + 387 - 8008) + 9(-1112 - 812 - 21 - 2492) + 9(-508 + 1827 + 273 - 6986) \\
-&= -8(-4611) + 9(-4437) + 9(-5394) \\
-&= 36888 - 39933 - 48546 = -51591
-\end{aligned}
-```
-
-**31)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} 3 & 2 & 7 & -8 & -10 \\ -1 & 6 & 6 & 0 & -2 \\ -1 & 5 & 2 & -9 & 2 \\ 0 & 3 & 5 & 2 & -7 \\ -2 & 8 & 0 & 9 & 10 \end{bmatrix}
-&= 1 \begin{vmatrix} 2 & 7 & -8 & -10 \\ 5 & 2 & -9 & 2 \\ 3 & 5 & 2 & -7 \\ 8 & 0 & 9 & 10 \end{vmatrix}
-+ 6 \begin{vmatrix} 3 & 7 & -8 & -10 \\ -1 & 2 & -9 & 2 \\ 0 & 5 & 2 & -7 \\ -2 & 0 & 9 & 10 \end{vmatrix}
-- 6 \begin{vmatrix} 3 & 2 & -8 & -10 \\ -1 & 5 & -9 & 2 \\ 0 & 3 & 2 & -7 \\ -2 & 8 & 9 & 10 \end{vmatrix}
-+ 2 \begin{vmatrix} 3 & 2 & 7 & -8 \\ -1 & 5 & 2 & -9 \\ 0 & 3 & 5 & 2 \\ -2 & 8 & 0 & 9 \end{vmatrix} \\
-&= 1(2152 - 441 - 3130) + 6(510 + 124 + 1477) - 6(306 + 188 + 2723) + 2(-633 + 1945 + 84) \\
-&= 1(-1419) + 6(2111) - 6(3217) + 2(1396) \\
-&= -1419 + 12666 - 19302 + 2792 = -5263
-\end{aligned}
-```
-
-**32)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} -1 & -8 & -4 & 6 & -4 \\ -1 & -8 & 1 & -10 & 9 \\ 6 & -7 & 7 & 8 & 9 \\ -9 & 7 & 10 & 8 & 8 \\ -5 & 6 & 9 & 0 & 3 \end{bmatrix}
-&= -5 \begin{vmatrix} -8 & -4 & 6 & -4 \\ -8 & 1 & -10 & 9 \\ -7 & 7 & 8 & 9 \\ 7 & 10 & 8 & 8 \end{vmatrix}
-- 6 \begin{vmatrix} -1 & -4 & 6 & -4 \\ -1 & 1 & -10 & 9 \\ 6 & 7 & 8 & 9 \\ -9 & 10 & 8 & 8 \end{vmatrix}
-+ 9 \begin{vmatrix} -1 & -8 & 6 & -4 \\ -1 & -8 & -10 & 9 \\ 6 & -7 & 8 & 9 \\ -9 & 7 & 8 & 8 \end{vmatrix}
-+ 3 \begin{vmatrix} -1 & -8 & -4 & 6 \\ -1 & -8 & 1 & -10 \\ 6 & -7 & 7 & 8 \\ -9 & 7 & 10 & 8 \end{vmatrix} \\
-&= -5(4512 - 8536 - 4080 + 5976) - 6(564 + 9512 + 6072 - 5304) + 9(2134 + 19024 + 5772 + 5128) + 3(-1494 - 10608 - 5128 - 6492) \\
-&= -5(-2128) - 6(10844) + 9(32058) + 3(-23722) \\
-&= 10640 - 65064 + 288522 - 71166 = 162932
-\end{aligned}
-```
-
-**33)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} 10 & -10 & -2 & 4 & 4 \\ 2 & 4 & 9 & 2 & 2 \\ 2 & -5 & -3 & 6 & -8 \\ 5 & 10 & 6 & -3 & 4 \\ 1 & 8 & -4 & 2 & 3 \end{bmatrix}
-&= 10 \begin{vmatrix} 4 & 9 & 2 & 2 \\ -5 & -3 & 6 & -8 \\ 10 & 6 & -3 & 4 \\ 8 & -4 & 2 & 3 \end{vmatrix}
-+ 10 \begin{vmatrix} 2 & 9 & 2 & 2 \\ 2 & -3 & 6 & -8 \\ 5 & 6 & -3 & 4 \\ 1 & -4 & 2 & 3 \end{vmatrix}
-- 2 \begin{vmatrix} 2 & 4 & 2 & 2 \\ 2 & -5 & 6 & -8 \\ 5 & 10 & -3 & 4 \\ 1 & 8 & 2 & 3 \end{vmatrix}
-- 4 \begin{vmatrix} 2 & 4 & 9 & 2 \\ 2 & -5 & -3 & -8 \\ 5 & 10 & 6 & 4 \\ 1 & 8 & -4 & 3 \end{vmatrix}
-+ 4 \begin{vmatrix} 2 & 4 & 9 & 2 \\ 2 & -5 & -3 & 6 \\ 5 & 10 & 6 & -3 \\ 1 & 8 & -4 & 2 \end{vmatrix} \\
-&= 10(-612 + 2295 + 1056 + 792) + 10(-306 + 1836 + 618 + 234) - 2(-510 + 816 - 378 - 666) - 4(1056 - 1236 - 1701 + 792) + 4(-792 + 468 + 2997 + 792) \\
-&= 10(3531) + 10(2382) - 2(-738) - 4(-1089) + 4(3465) \\
-&= 35310 + 23820 + 1476 + 4356 + 13860 = 78822
-\end{aligned}
-```
-
-**34)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} -5 & -9 & 10 & 8 & 0 \\ -5 & -9 & -2 & 0 & 10 \\ 3 & -4 & -5 & -10 & 2 \\ 1 & 8 & -6 & -4 & -6 \\ 7 & -3 & 3 & -1 & -3 \end{bmatrix}
-&= -5 \begin{vmatrix} -9 & -2 & 0 & 10 \\ -4 & -5 & -10 & 2 \\ 8 & -6 & -4 & -6 \\ -3 & 3 & -1 & -3 \end{vmatrix}
-+ 9 \begin{vmatrix} -5 & -2 & 0 & 10 \\ 3 & -5 & -10 & 2 \\ 1 & -6 & -4 & -6 \\ 7 & 3 & -1 & -3 \end{vmatrix}
-+ 10 \begin{vmatrix} -5 & -9 & 0 & 10 \\ 3 & -4 & -10 & 2 \\ 1 & 8 & -4 & -6 \\ 7 & -3 & -1 & -3 \end{vmatrix}
-- 8 \begin{vmatrix} -5 & -9 & -2 & 10 \\ 3 & -4 & -5 & 2 \\ 1 & 8 & -6 & -6 \\ 7 & -3 & 3 & -3 \end{vmatrix} \\
-&= -5(-3294 - 968 + 2320) + 9(-1830 + 924 + 2610) + 10(2420 + 4158 - 6380) - 8(1710 + 3537 + 176 - 4930) \\
-&= -5(-1942) + 9(1704) + 10(198) - 8(493) \\
-&= 9710 + 15336 + 1980 - 3944 = 23082
-\end{aligned}
-```
-
-**35)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} 2 & 0 & -5 & -4 & 0 \\ 8 & 10 & 8 & 10 & -5 \\ 10 & -9 & 3 & -4 & -3 \\ -3 & 9 & 4 & -8 & 3 \\ 2 & -8 & 2 & -1 & -6 \end{bmatrix}
-&= 2 \begin{vmatrix} 10 & 8 & 10 & -5 \\ -9 & 3 & -4 & -3 \\ 9 & 4 & -8 & 3 \\ -8 & 2 & -1 & -6 \end{vmatrix}
-- 5 \begin{vmatrix} 8 & 10 & 10 & -5 \\ 10 & -9 & -4 & -3 \\ -3 & 9 & -8 & 3 \\ 2 & -8 & -1 & -6 \end{vmatrix}
-+ 4 \begin{vmatrix} 8 & 10 & 8 & -5 \\ 10 & -9 & 3 & -3 \\ -3 & 9 & 4 & 3 \\ 2 & -8 & 2 & -6 \end{vmatrix} \\
-&= 2(-30 + 2880 + 2100 - 445) - 5(-2880 - 5010 - 2100 - 2915) + 4(1680 + 2940 - 1680 + 1960) \\
-&= 2(4505) - 5(-12905) + 4(4900) \\
-&= 9010 + 64525 + 19600 = 93135
-\end{aligned}
-```
-
-**36)**
-
-```math
-\begin{aligned}
-\det \begin{bmatrix} -5 & -5 & -5 & -9 & -5 \\ -9 & 1 & -1 & -2 & -1 \\ 3 & 2 & -9 & 0 & 8 \\ -9 & -8 & -2 & -4 & -3 \\ 4 & 4 & 1 & 3 & 7 \end{bmatrix}
-&= 3 \begin{vmatrix} -5 & -5 & -9 & -5 \\ 1 & -1 & -2 & -1 \\ -8 & -2 & -4 & -3 \\ 4 & 1 & 3 & 7 \end{vmatrix}
-- 2 \begin{vmatrix} -5 & -5 & -9 & -5 \\ -9 & -1 & -2 & -1 \\ -9 & -2 & -4 & -3 \\ 4 & 1 & 3 & 7 \end{vmatrix}
-- 9 \begin{vmatrix} -5 & -5 & -9 & -5 \\ -9 & 1 & -2 & -1 \\ -9 & -8 & -4 & -3 \\ 4 & 4 & 3 & 7 \end{vmatrix}
-+ 8 \begin{vmatrix} -5 & -5 & -5 & -9 \\ -9 & 1 & -1 & -2 \\ -9 & -8 & -2 & -4 \\ 4 & 4 & 1 & 3 \end{vmatrix} \\
-&= 3(5 - 495 + 495 - 50) - 2(5 + 400 - 441 + 45) - 9(495 + 400 - 4059 + 455) + 8(50 + 45 - 455 + 45) \\
-&= 3(-45) - 2(9) - 9(-2709) + 8(-315) \\
-&= -135 - 18 + 24381 - 2520 = 21708
-\end{aligned}
-```
+# Método de Gauss y Gauss-Jordan
+ 
+## Resuelve las ecuaciones por Gauss (ejercicios 37 al 44)
+ 
+### Ejercicio 37:
+ 
+$$
+\left[\begin{array}{ccc|c} 6 & 1 & -1 & -22 \\ -1 & 3 & 3 & 22 \\ -6 & 0 & -6 & 12 \end{array}\right] \; \xrightarrow[R_3 \to R_3 + R_1]{R_2 \to 6R_2 + R_1} \; \left[\begin{array}{ccc|c} 6 & 1 & -1 & -22 \\ 0 & 19 & 17 & 110 \\ 0 & 1 & -7 & -10 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 19R_3 - R_2} \; \left[\begin{array}{ccc|c} 6 & 1 & -1 & -22 \\ 0 & 19 & 17 & 110 \\ 0 & 0 & -150 & -300 \end{array}\right]
+$$
+ 
+- Renglón 3: $-150z = -300 \to z = 2$
+- Renglón 2: $19y + 34 = 110 \to y = 4$
+- Renglón 1: $6x + 4 - 2 = -22 \to x = -4$
+Solución: $x = -4,\ y = 4,\ z = 2$
+ 
+### Ejercicio 38:
+ 
+$$
+\left[\begin{array}{ccc|c} -4 & -3 & -2 & -8 \\ 1 & -4 & -2 & -3 \\ 4 & -2 & 1 & 6 \end{array}\right] \; \xrightarrow[R_3 \to R_3 + R_1]{R_2 \to 4R_2 + R_1} \; \left[\begin{array}{ccc|c} -4 & -3 & -2 & -8 \\ 0 & -19 & -10 & -20 \\ 0 & -5 & -1 & -2 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 19R_3 - 5R_2} \; \left[\begin{array}{ccc|c} -4 & -3 & -2 & -8 \\ 0 & -19 & -10 & -20 \\ 0 & 0 & 31 & 62 \end{array}\right]
+$$
+ 
+- Renglón 3: $31c = 62 \to c = 2$
+- Renglón 2: $-19b - 20 = -20 \to b = 0$
+- Renglón 1: $-4a + 0 - 4 = -8 \to a = 1$
+Solución: $a = 1,\ b = 0,\ c = 2$
+ 
+### Ejercicio 39:
+ 
+$$
+\left[\begin{array}{ccc|c} 1 & 5 & -4 & -14 \\ 2 & -5 & -5 & -7 \\ 3 & 3 & 2 & -2 \end{array}\right] \; \xrightarrow[R_3 \to R_3 - 3R_1]{R_2 \to R_2 - 2R_1} \; \left[\begin{array}{ccc|c} 1 & 5 & -4 & -14 \\ 0 & -15 & 3 & 21 \\ 0 & -12 & 14 & 40 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 5R_3 - 4R_2} \; \left[\begin{array}{ccc|c} 1 & 5 & -4 & -14 \\ 0 & -15 & 3 & 21 \\ 0 & 0 & 58 & 116 \end{array}\right]
+$$
+ 
+- Renglón 3: $58c = 116 \to c = 2$
+- Renglón 2: $-15b + 6 = 21 \to b = -1$
+- Renglón 1: $a - 5 - 8 = -14 \to a = -1$
+Solución: $a = -1,\ b = -1,\ c = 2$
+ 
+### Ejercicio 40:
+ 
+$$
+\left[\begin{array}{ccc|c} 6 & 6 & 5 & 16 \\ -6 & 6 & 1 & 20 \\ 2 & -2 & 3 & 0 \end{array}\right] \; \xrightarrow[R_3 \to 3R_3 - R_1]{R_2 \to R_2 + R_1} \; \left[\begin{array}{ccc|c} 6 & 6 & 5 & 16 \\ 0 & 12 & 6 & 36 \\ 0 & -12 & 4 & -16 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to R_3 + R_2} \; \left[\begin{array}{ccc|c} 6 & 6 & 5 & 16 \\ 0 & 12 & 6 & 36 \\ 0 & 0 & 10 & 20 \end{array}\right]
+$$
+ 
+- Renglón 3: $10z = 20 \to z = 2$
+- Renglón 2: $12y + 12 = 36 \to y = 2$
+- Renglón 1: $6x + 12 + 10 = 16 \to x = -1$
+Solución: $x = -1,\ y = 2,\ z = 2$
+ 
+### Ejercicio 41:
+ 
+$$
+\left[\begin{array}{ccc|c} -2 & 1 & -4 & 7 \\ 4 & 6 & 1 & 19 \\ -6 & -6 & -5 & -17 \end{array}\right] \; \xrightarrow[R_3 \to R_3 - 3R_1]{R_2 \to R_2 + 2R_1} \; \left[\begin{array}{ccc|c} -2 & 1 & -4 & 7 \\ 0 & 8 & -7 & 33 \\ 0 & -9 & 7 & -38 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 8R_3 + 9R_2} \; \left[\begin{array}{ccc|c} -2 & 1 & -4 & 7 \\ 0 & 8 & -7 & 33 \\ 0 & 0 & -7 & -7 \end{array}\right]
+$$
+ 
+- Renglón 3: $-7c = -7 \to c = 1$
+- Renglón 2: $8b - 7 = 33 \to b = 5$
+- Renglón 1: $-2a + 5 - 4 = 7 \to a = -3$
+Solución: $a = -3,\ b = 5,\ c = 1$
+ 
+### Ejercicio 42:
+ 
+$$
+\left[\begin{array}{ccc|c} 5 & -3 & 5 & 22 \\ -4 & -1 & 1 & -16 \\ 2 & 4 & -1 & 11 \end{array}\right] \; \xrightarrow[R_3 \to 5R_3 - 2R_1]{R_2 \to 5R_2 + 4R_1} \; \left[\begin{array}{ccc|c} 5 & -3 & 5 & 22 \\ 0 & -17 & 25 & 8 \\ 0 & 26 & -15 & 11 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 17R_3 + 26R_2} \; \left[\begin{array}{ccc|c} 5 & -3 & 5 & 22 \\ 0 & -17 & 25 & 8 \\ 0 & 0 & 395 & 395 \end{array}\right]
+$$
+ 
+- Renglón 3: $395c = 395 \to c = 1$
+- Renglón 2: $-17b + 25 = 8 \to b = 1$
+- Renglón 1: $5a - 3 + 5 = 22 \to a = 4$
+Solución: $a = 4,\ b = 1,\ c = 1$
+ 
+### Ejercicio 43:
+ 
+$$
+\left[\begin{array}{ccc|c} -3 & 5 & 0 & 26 \\ -6 & 4 & 1 & 26 \\ 3 & 5 & 3 & 8 \end{array}\right] \; \xrightarrow[R_3 \to R_3 + R_1]{R_2 \to R_2 - 2R_1} \; \left[\begin{array}{ccc|c} -3 & 5 & 0 & 26 \\ 0 & -6 & 1 & -26 \\ 0 & 10 & 3 & 34 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 3R_3 + 5R_2} \; \left[\begin{array}{ccc|c} -3 & 5 & 0 & 26 \\ 0 & -6 & 1 & -26 \\ 0 & 0 & 14 & -28 \end{array}\right]
+$$
+ 
+- Renglón 3: $14c = -28 \to c = -2$
+- Renglón 2: $-6b - 2 = -26 \to b = 4$
+- Renglón 1: $-3a + 20 = 26 \to a = -2$
+Solución: $a = -2,\ b = 4,\ c = -2$
+ 
+### Ejercicio 44:
+ 
+$$
+\left[\begin{array}{ccc|c} 5 & -5 & -1 & -30 \\ 5 & -6 & -1 & -29 \\ -5 & 4 & -4 & 6 \end{array}\right] \; \xrightarrow[R_3 \to R_3 + R_1]{R_2 \to R_2 - R_1} \; \left[\begin{array}{ccc|c} 5 & -5 & -1 & -30 \\ 0 & -1 & 0 & 1 \\ 0 & -1 & -5 & -24 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to R_3 - R_2} \; \left[\begin{array}{ccc|c} 5 & -5 & -1 & -30 \\ 0 & -1 & 0 & 1 \\ 0 & 0 & -5 & -25 \end{array}\right]
+$$
+ 
+- Renglón 3: $-5c = -25 \to c = 5$
+- Renglón 2: $-b = 1 \to b = -1$
+- Renglón 1: $5a + 5 - 5 = -30 \to a = -6$
+Solución: $a = -6,\ b = -1,\ c = 5$
+ 
+## Resuelve las ecuaciones por Gauss-Jordan (ejercicios 45 al 52)
+ 
+### Ejercicio 45:
+ 
+$$
+\left[\begin{array}{ccc|c} 4 & -5 & -1 & -20 \\ -1 & 2 & 1 & -1 \\ -1 & 1 & 0 & -4 \end{array}\right] \; \xrightarrow{R_1 \leftrightarrow R_2} \; \left[\begin{array}{ccc|c} -1 & 2 & 1 & -1 \\ 4 & -5 & -1 & -20 \\ -1 & 1 & 0 & -4 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to R_3 - R_1]{R_2 \to R_2 + 4R_1} \; \left[\begin{array}{ccc|c} -1 & 2 & 1 & -1 \\ 0 & 3 & 3 & -24 \\ 0 & -1 & -1 & -3 \end{array}\right] \; \xrightarrow{R_2 \to \frac{1}{3}R_2} \; \left[\begin{array}{ccc|c} -1 & 2 & 1 & -1 \\ 0 & 1 & 1 & -8 \\ 0 & -1 & -1 & -3 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to R_3 + R_2]{R_1 \to R_1 - 2R_2} \; \left[\begin{array}{ccc|c} -1 & 0 & -1 & 15 \\ 0 & 1 & 1 & -8 \\ 0 & 0 & 0 & -11 \end{array}\right] \; \xrightarrow{R_3 \to \frac{1}{11}R_3} \; \left[\begin{array}{ccc|c} -1 & 0 & -1 & 15 \\ 0 & 1 & 1 & -8 \\ 0 & 0 & 0 & -1 \end{array}\right]
+$$
+ 
+Solución: el renglón 3 queda $0 = -1$, lo cual es imposible, por lo tanto el sistema no tiene solución.
+ 
+### Ejercicio 46:
+ 
+$$
+\left[\begin{array}{ccc|c} -5 & -5 & 5 & 10 \\ -6 & 0 & -2 & -16 \\ -6 & 0 & 1 & -19 \end{array}\right] \; \xrightarrow[R_3 \to 5R_3 - 6R_1]{R_2 \to 5R_2 - 6R_1} \; \left[\begin{array}{ccc|c} -5 & -5 & 5 & 10 \\ 0 & 30 & -40 & -140 \\ 0 & 30 & -25 & -155 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to \frac{1}{5}R_3]{R_2 \to \frac{1}{10}R_2} \; \left[\begin{array}{ccc|c} -5 & -5 & 5 & 10 \\ 0 & 3 & -4 & -14 \\ 0 & 6 & -5 & -31 \end{array}\right] \; \xrightarrow[R_3 \to R_3 - 2R_2]{R_1 \to 3R_1 + 5R_2} \; \left[\begin{array}{ccc|c} -15 & 0 & -5 & -40 \\ 0 & 3 & -4 & -14 \\ 0 & 0 & 3 & -3 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to \frac{1}{3}R_3]{R_1 \to \frac{1}{5}R_1} \; \left[\begin{array}{ccc|c} -3 & 0 & -1 & -8 \\ 0 & 3 & -4 & -14 \\ 0 & 0 & 1 & -1 \end{array}\right] \; \xrightarrow[R_2 \to R_2 + 4R_3]{R_1 \to R_1 + R_3} \; \left[\begin{array}{ccc|c} -3 & 0 & 0 & -9 \\ 0 & 3 & 0 & -18 \\ 0 & 0 & 1 & -1 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_2 \to \frac{1}{3}R_2]{R_1 \to \frac{1}{3}R_1} \; \left[\begin{array}{ccc|c} -1 & 0 & 0 & -3 \\ 0 & 1 & 0 & -6 \\ 0 & 0 & 1 & -1 \end{array}\right] \; \xrightarrow{R_1 \to -R_1} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & 3 \\ 0 & 1 & 0 & -6 \\ 0 & 0 & 1 & -1 \end{array}\right]
+$$
+ 
+Solución: $a = 3,\ b = -6,\ c = -1$
+ 
+### Ejercicio 47:
+ 
+$$
+\left[\begin{array}{ccc|c} 0 & -3 & -2 & -26 \\ 1 & 0 & 2 & 1 \\ 2 & -3 & 2 & 3 \end{array}\right] \; \xrightarrow{R_1 \leftrightarrow R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 2 & -3 & 2 & 3 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to R_3 - 2R_1} \; \left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 0 & -3 & -2 & 1 \end{array}\right] \; \xrightarrow{R_3 \to R_3 - R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 0 & 0 & 0 & 27 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to \frac{1}{27}R_3} \; \left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 0 & 0 & 0 & 1 \end{array}\right]
+$$
+ 
+Solución: el renglón 3 queda $0 = 1$, lo cual es imposible, por lo tanto el sistema no tiene solución.
+ 
+### Ejercicio 48:
+ 
+$$
+\left[\begin{array}{ccc|c} 3 & 0 & -1 & 8 \\ -2 & 1 & 0 & -5 \\ -3 & -3 & 5 & -1 \end{array}\right] \; \xrightarrow{R_1 \leftrightarrow R_2} \; \left[\begin{array}{ccc|c} -2 & 1 & 0 & -5 \\ 3 & 0 & -1 & 8 \\ -3 & -3 & 5 & -1 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to 2R_3 - 3R_1]{R_2 \to 2R_2 + 3R_1} \; \left[\begin{array}{ccc|c} -2 & 1 & 0 & -5 \\ 0 & 3 & -2 & 1 \\ 0 & -9 & 10 & 13 \end{array}\right] \; \xrightarrow[R_3 \to R_3 + 3R_2]{R_1 \to 3R_1 - R_2} \; \left[\begin{array}{ccc|c} -6 & 0 & 2 & -16 \\ 0 & 3 & -2 & 1 \\ 0 & 0 & 4 & 16 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to \frac{1}{4}R_3]{R_1 \to \frac{1}{2}R_1} \; \left[\begin{array}{ccc|c} -3 & 0 & 1 & -8 \\ 0 & 3 & -2 & 1 \\ 0 & 0 & 1 & 4 \end{array}\right] \; \xrightarrow[R_2 \to R_2 + 2R_3]{R_1 \to R_1 - R_3} \; \left[\begin{array}{ccc|c} -3 & 0 & 0 & -12 \\ 0 & 3 & 0 & 9 \\ 0 & 0 & 1 & 4 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_2 \to \frac{1}{3}R_2]{R_1 \to \frac{1}{3}R_1} \; \left[\begin{array}{ccc|c} -1 & 0 & 0 & -4 \\ 0 & 1 & 0 & 3 \\ 0 & 0 & 1 & 4 \end{array}\right] \; \xrightarrow{R_1 \to -R_1} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & 4 \\ 0 & 1 & 0 & 3 \\ 0 & 0 & 1 & 4 \end{array}\right]
+$$
+ 
+Solución: $r = 4,\ s = 3,\ t = 4$
+ 
+### Ejercicio 49:
+ 
+$$
+\left[\begin{array}{ccc|c} 0 & -6 & 3 & 15 \\ -3 & -6 & 0 & -6 \\ 1 & -6 & 4 & 22 \end{array}\right] \; \xrightarrow{R_1 \leftrightarrow R_3} \; \left[\begin{array}{ccc|c} 1 & -6 & 4 & 22 \\ -3 & -6 & 0 & -6 \\ 0 & -6 & 3 & 15 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_2 \to R_2 + 3R_1} \; \left[\begin{array}{ccc|c} 1 & -6 & 4 & 22 \\ 0 & -24 & 12 & 60 \\ 0 & -6 & 3 & 15 \end{array}\right] \; \xrightarrow[R_3 \to \frac{1}{3}R_3]{R_2 \to \frac{1}{12}R_2} \; \left[\begin{array}{ccc|c} 1 & -6 & 4 & 22 \\ 0 & -2 & 1 & 5 \\ 0 & -2 & 1 & 5 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to R_3 - R_2]{R_1 \to R_1 - 3R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & 1 & 7 \\ 0 & -2 & 1 & 5 \\ 0 & 0 & 0 & 0 \end{array}\right] \; \xrightarrow{R_2 \to -\frac{1}{2}R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & 1 & 7 \\ 0 & 1 & -\frac{1}{2} & -\frac{5}{2} \\ 0 & 0 & 0 & 0 \end{array}\right]
+$$
+ 
+Solución (infinitas soluciones, $t \in \mathbb{R}$): $x = 7 - t,\ y = -\frac{5}{2} + \frac{1}{2}t,\ z = t$
+ 
+### Ejercicio 50:
+ 
+$$
+\left[\begin{array}{ccc|c} 0 & -3 & 0 & 3 \\ 2 & -2 & -6 & -6 \\ 5 & 1 & 4 & -21 \end{array}\right] \; \xrightarrow{R_1 \leftrightarrow R_2} \; \left[\begin{array}{ccc|c} 2 & -2 & -6 & -6 \\ 0 & -3 & 0 & 3 \\ 5 & 1 & 4 & -21 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_3 \to 2R_3 - 5R_1} \; \left[\begin{array}{ccc|c} 2 & -2 & -6 & -6 \\ 0 & -3 & 0 & 3 \\ 0 & 12 & 38 & -12 \end{array}\right] \; \xrightarrow[R_3 \to \frac{1}{2}R_3]{R_2 \to \frac{1}{3}R_2} \; \left[\begin{array}{ccc|c} 2 & -2 & -6 & -6 \\ 0 & -1 & 0 & 1 \\ 0 & 6 & 19 & -6 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to R_3 + 6R_2]{R_1 \to R_1 - 2R_2} \; \left[\begin{array}{ccc|c} 2 & 0 & -6 & -8 \\ 0 & -1 & 0 & 1 \\ 0 & 0 & 19 & 0 \end{array}\right] \; \xrightarrow[R_3 \to \frac{1}{19}R_3]{R_1 \to \frac{1}{2}R_1} \; \left[\begin{array}{ccc|c} 1 & 0 & -3 & -4 \\ 0 & -1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow{R_1 \to R_1 + 3R_3} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & -4 \\ 0 & -1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{array}\right] \; \xrightarrow{R_2 \to -R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & -4 \\ 0 & 1 & 0 & -1 \\ 0 & 0 & 1 & 0 \end{array}\right]
+$$
+ 
+Solución: $r = -4,\ s = -1,\ t = 0$
+ 
+### Ejercicio 51:
+ 
+$$
+\left[\begin{array}{ccc|c} -5 & 0 & 1 & -16 \\ -2 & 2 & 1 & -7 \\ 5 & 2 & 4 & 11 \end{array}\right] \; \xrightarrow{R_1 \leftrightarrow R_2} \; \left[\begin{array}{ccc|c} -2 & 2 & 1 & -7 \\ -5 & 0 & 1 & -16 \\ 5 & 2 & 4 & 11 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to 2R_3 + 5R_1]{R_2 \to 2R_2 - 5R_1} \; \left[\begin{array}{ccc|c} -2 & 2 & 1 & -7 \\ 0 & -10 & -3 & 3 \\ 0 & 14 & 13 & -13 \end{array}\right] \; \xrightarrow[R_3 \to 5R_3 + 7R_2]{R_1 \to 5R_1 + R_2} \; \left[\begin{array}{ccc|c} -10 & 0 & 2 & -32 \\ 0 & -10 & -3 & 3 \\ 0 & 0 & 44 & -44 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to \frac{1}{44}R_3]{R_1 \to \frac{1}{2}R_1} \; \left[\begin{array}{ccc|c} -5 & 0 & 1 & -16 \\ 0 & -10 & -3 & 3 \\ 0 & 0 & 1 & -1 \end{array}\right] \; \xrightarrow[R_2 \to R_2 + 3R_3]{R_1 \to R_1 - R_3} \; \left[\begin{array}{ccc|c} -5 & 0 & 0 & -15 \\ 0 & -10 & 0 & 0 \\ 0 & 0 & 1 & -1 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_2 \to \frac{1}{10}R_2]{R_1 \to \frac{1}{5}R_1} \; \left[\begin{array}{ccc|c} -1 & 0 & 0 & -3 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & -1 \end{array}\right] \; \xrightarrow[R_2 \to -R_2]{R_1 \to -R_1} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & 3 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & -1 \end{array}\right]
+$$
+ 
+Solución: $r = 3,\ s = 0,\ t = -1$
+ 
+### Ejercicio 52:
+ 
+$$
+\left[\begin{array}{ccc|c} 1 & 1 & -5 & 11 \\ -1 & -2 & -3 & 7 \\ 6 & -5 & 0 & 28 \end{array}\right] \; \xrightarrow[R_3 \to R_3 - 6R_1]{R_2 \to R_2 + R_1} \; \left[\begin{array}{ccc|c} 1 & 1 & -5 & 11 \\ 0 & -1 & -8 & 18 \\ 0 & -11 & 30 & -38 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_3 \to R_3 - 11R_2]{R_1 \to R_1 + R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & -13 & 29 \\ 0 & -1 & -8 & 18 \\ 0 & 0 & 118 & -236 \end{array}\right] \; \xrightarrow{R_3 \to \frac{1}{118}R_3} \; \left[\begin{array}{ccc|c} 1 & 0 & -13 & 29 \\ 0 & -1 & -8 & 18 \\ 0 & 0 & 1 & -2 \end{array}\right]
+$$
+ 
+$$
+\xrightarrow[R_2 \to R_2 + 8R_3]{R_1 \to R_1 + 13R_3} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & 3 \\ 0 & -1 & 0 & 2 \\ 0 & 0 & 1 & -2 \end{array}\right] \; \xrightarrow{R_2 \to -R_2} \; \left[\begin{array}{ccc|c} 1 & 0 & 0 & 3 \\ 0 & 1 & 0 & -2 \\ 0 & 0 & 1 & -2 \end{array}\right]
+$$
+ 
+Solución: $x = 3,\ y = -2,\ z = -2$
