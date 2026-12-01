@@ -5,22 +5,193 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title id="titulo-pagina">Cargando... - Blog Matemático</title>
     <style>
+        :root {
+            --fondo: #f7f8fc;
+            --tarjeta: #ffffff;
+            --texto: #2b2d42;
+            --principal: #1a5276;
+            --acento: #1a5276;
+            --borde: #486abb;
+            --fondoDiv: #c8d5f3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            max-width: 700px;
-            margin: 20px auto;
-            padding: 10px;
-            color: #222;
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--texto);
+            background: var(--fondo);
         }
+        
+        /* Encabezado y navegación */
         header {
-            border-bottom: 2px solid #1a5276;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
+            background: var(--principal);
+            color: #fff;
+            padding: 1.5rem 1rem;
+            text-align: center;
         }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        article,
+        section {
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h2, h3 {
+            color: var(--principal);
+            line-height: 1.3;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--acento);
+            padding-bottom: 0.3rem;
+        }
+
+        div {
+            text-align: center;
+            background: var(--fondoDiv);
+            border-radius: 10px;
+            border: 1px solid var(--borde);
+        }
+
+        ul, ol {
+            padding-left: 20px;
+            margin: 10px;
+        }
+
+        li {
+            margin-bottom: 0.3rem;
+        }
+
         .volver {
             color: #2980b9;
             text-decoration: none;
             font-weight: bold;
+            background: var(--tarjeta);
+            border: 3px solid var(--tarjeta);
+            border-radius: 10px;
+        }
+
+        /* Estilos para matrices, determinantes y sistemas */
+        .math-block {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 1rem;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-family: "Cambria Math", "Times New Roman", serif;
+            font-size: 1.1rem;
+        }
+
+        /* Evita que los div internos hereden el fondo y borde global */
+        .math-block div {
+            background: transparent;
+            border: none;
+            border-radius: 0;
+        }
+
+        .matrix {
+            display: inline-table;
+            border-collapse: collapse;
+            position: relative;
+            padding: 4px 10px;
+            margin: 0 4px;
+            background: transparent;
+        }
+
+        /* Corchetes de matriz [ ] */
+        .matrix::before,
+        .matrix::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 8px;
+            border: 2px solid var(--texto);
+        }
+
+        .matrix::before {
+            left: 0;
+            border-right: none;
+        }
+
+        .matrix::after {
+            right: 0;
+            border-left: none;
+        }
+
+        /* Barras de determinante | | */
+        .det::before,
+        .det::after {
+            border-top: none;
+            border-bottom: none;
+            width: 2px;
+        }
+
+        .matrix td {
+            padding: 4px 10px;
+            text-align: center;
+            border: none;
+        }
+
+        /* Línea divisoria para matriz aumentada [A | B] */
+        .matrix td.aug {
+            border-left: 2px solid var(--texto);
+            padding-left: 12px;
+        }
+
+        .fraction {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            vertical-align: middle;
+            font-size: 0.95rem;
+        }
+
+        .fraction span:first-child {
+            border-bottom: 1px solid var(--texto);
+            padding: 0 4px;
+        }
+
+        /* Tablas informativas (propiedades y tipos de sistemas) */
+        section > table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        section > table th,
+        section > table td {
+            border: 1px solid var(--borde);
+            padding: 0.6rem;
+            text-align: left;
+        }
+
+        section > table th {
+            background: var(--fondoDiv);
+            color: var(--principal);
         }
     </style>
 </head>

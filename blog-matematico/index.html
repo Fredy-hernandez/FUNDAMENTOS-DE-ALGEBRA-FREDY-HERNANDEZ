@@ -5,12 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog Matemático Interactivo</title>
     <style>
+        :root {
+                --fondo: #f7f8fc;
+                --tarjeta: #ffffff;
+                --texto: #2b2d42;
+                --principal: #1a5276;
+                --acento: #1a5276;
+                --borde: #dde2ee;
+            }
+
         body {
             font-family: Arial, sans-serif;
             max-width: 700px;
             margin: 20px auto;
             padding: 10px;
-            color: #222;
+            color: var(--texto);
+            background: var(--fondo);
         }
 
         h1 {
@@ -19,6 +29,16 @@
             border-bottom: 2px solid #1a5276;
             padding-bottom: 5px;
         }
+
+        article,
+            section {
+                background: var(--tarjeta);
+                border: 1px solid var(--borde);
+                border-radius: 10px;
+                padding: 1.5rem;
+                margin-bottom: 1.5rem;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            }
 
         .subtitulo {
             font-size: 18px;
@@ -137,24 +157,32 @@
             font-size: 14px;
             color: #555;
         }
+        
+        
+        
     </style>
 </head>
 <body>
 
     <h1 id="titulo" onclick="cambiarColorTitulo()">Blog Matemático Interactivo</h1>
 
+<section>
     <h2 class="subtitulo">Entradas del Blog</h2>
     
     <!-- Aquí JavaScript inyectará las entradas desde posts.js -->
     <ul id="lista-entradas"></ul>
+</section>
 
+<section>
     <h2 class="subtitulo">Herramientas</h2>
 
     <a class="herramienta" href="graficador.html">
         <strong>Graficador de Matrices</strong>
         <span>Convierte una matriz en imagen y aplícale operaciones matriciales.</span>
     </a>
+</section>
 
+<section>
     <h2 class="subtitulo">Recursos y Conceptos Básicos</h2>
 
     <p onclick="alternarLista('conceptos')" style="cursor: pointer;">
@@ -167,7 +195,7 @@
         <li onclick="resaltarElemento(this)">Cálculo: Análisis del cambio y del movimiento.</li>
         <li onclick="resaltarElemento(this)">Estadística: Análisis y tratamiento de datos.</li>
     </ul>
-
+</section>
     <!-- Archivo de configuración que contiene el arreglo de entradas -->
     <script src="posts.js"></script>
 
