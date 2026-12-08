@@ -2,7 +2,7 @@ contenidoEntrada = `
 <article class="blog-entry" id="matrices-2">
   <header>
     <h2>Matrices II: Determinantes, Regla de Sarrus y Cofactores</h2>
-    <p class="meta">Unidad III: Álgebra Lineal · Tema 2</p>
+    <p class="meta">Unidad III: Álgebra Lineal</p>
   </header>
 
   <section>

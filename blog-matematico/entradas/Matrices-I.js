@@ -2,7 +2,7 @@ contenidoEntrada = `
 <article class="blog-entry" id="matrices-1">
   <header>
     <h2>Matrices I: Definición, Tipos y Operaciones Básicas</h2>
-    <p class="meta">Unidad III: Álgebra Lineal · Tema 1</p>
+    <p class="meta">Unidad III: Álgebra Lineal</p>
   </header>
 
   <section>

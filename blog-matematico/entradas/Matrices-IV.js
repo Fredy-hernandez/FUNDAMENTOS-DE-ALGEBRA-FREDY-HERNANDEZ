@@ -2,7 +2,7 @@ contenidoEntrada = `
 <article class="blog-entry" id="matrices-4">
   <header>
     <h2>Matrices IV: Matriz Inversa (n × n), Regla de Cramer, Ecuaciones Cuadráticas y Matriciales</h2>
-    <p class="meta">Unidad III: Álgebra Lineal · Tema 4</p>
+    <p class="meta">Unidad III: Álgebra Lineal</p>
   </header>
 
   <section>

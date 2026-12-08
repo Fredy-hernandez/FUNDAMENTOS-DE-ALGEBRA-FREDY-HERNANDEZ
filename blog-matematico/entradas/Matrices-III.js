@@ -2,7 +2,7 @@ contenidoEntrada = `
 <article class="blog-entry" id="matrices-3">
   <header>
     <h2>Matrices III: Sistemas de Ecuaciones, Gauss y Gauss-Jordan</h2>
-    <p class="meta">Unidad III: Álgebra Lineal · Tema 3</p>
+    <p class="meta">Unidad III: Álgebra Lineal</p>
   </header>
 
   <section>
